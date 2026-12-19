@@ -4,11 +4,11 @@ import TerraPulseLogo from '../assets/logo/TerraPulseLogo';
 
 const resourceModals = {
   insights: {
-    title: 'TerraPulse Environmental Intelligence Briefs',
+    title: 'Nimbous Environmental Intelligence Briefs',
     subtitle: 'Strategic Product Direction & Watershed Focus',
     icon: BookOpen,
     body: [
-      'TerraPulse begins with a focused mission: helping organizations in Nigeria identify and monitor flood exposure before and during high-risk periods.',
+      'Nimbous begins with a focused mission: helping organizations in Nigeria identify and monitor flood exposure before and during high-risk periods.',
       'Rather than claiming universal natural disaster prediction from day one, our analytical methodology focuses on combining satellite Earth observation (SAR and optical passes), meteorological precipitation feeds, digital elevation models (DEM) and verified local field observations into actionable location-specific insights.',
       'Organizations participating in the early access programme receive periodic situational briefings and methodology documentation tailored to their pilot region.',
     ],
@@ -29,8 +29,8 @@ const resourceModals = {
     subtitle: 'Institutional Data Protection & Operational Safeguards',
     icon: Shield,
     body: [
-      'Responsible Data Collection: TerraPulse collects only the institutional contact and pilot scoping details voluntarily submitted through our Early Access Programme form.',
-      'Operational Security & Sensitive Locations: TerraPulse enforces strict access controls around sensitive infrastructure coordinates and community observations shared during pilot engagements.',
+      'Responsible Data Collection: Nimbous collects only the institutional contact and pilot scoping details voluntarily submitted through our Early Access Programme form.',
+      'Operational Security & Sensitive Locations: Nimbous enforces strict access controls around sensitive infrastructure coordinates and community observations shared during pilot engagements.',
       'No Third-Party Commercial Resale: Contact details and organizational pilot inquiries are used solely for evaluating collaboration opportunities and are never sold or shared with external advertising networks.',
     ],
   },
@@ -97,7 +97,7 @@ export default function Footer() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`TerraPulse on ${social.name}`}
+                  aria-label={`Nimbous on ${social.name}`}
                   className="px-3 py-1.5 rounded-lg bg-[#101C2C] hover:bg-[#1D3557] border border-white/10 hover:border-[#55D3BD]/40 text-xs font-mono text-[#F4F7FA]/85 hover:text-[#55D3BD] transition-colors inline-flex items-center gap-1.5"
                 >
                   <span>{social.name}</span>
@@ -164,7 +164,7 @@ export default function Footer() {
                   onClick={(e) => scrollToSection(e, 'platform')}
                   className="text-[#7B8794] hover:text-[#F4F7FA] transition-colors"
                 >
-                  About TerraPulse
+                  About Nimbous
                 </a>
               </li>
               <li>
@@ -245,7 +245,7 @@ export default function Footer() {
 
         {/* Bottom Copyright & Disclaimer Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#7B8794]">
-          <p>© 2026 TerraPulse. All rights reserved.</p>
+          <p>© 2026 Nimbous. All rights reserved.</p>
           <p className="font-mono text-[11px]">
             See Risk Earlier. Protect What Matters. • Initial Focus: Flood-Risk Intelligence
           </p>

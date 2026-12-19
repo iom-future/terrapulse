@@ -150,7 +150,7 @@ export default function Problem() {
               }}
               className="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#1D3557] hover:bg-[#3978E8] text-[#F4F7FA] font-semibold text-sm border border-white/10 transition-colors shrink-0 self-start lg:self-center"
             >
-              <span>See How TerraPulse Works</span>
+              <span>See How Nimbous Works</span>
               <ArrowRight className="w-4 h-4 text-[#55D3BD]" />
             </a>
           </div>

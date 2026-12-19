@@ -42,7 +42,7 @@ export default function FAQ() {
               id="faq-heading"
               className="font-heading text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#101C2C] leading-tight"
             >
-              Clear Answers on How TerraPulse Operates.
+              Clear Answers on How Nimbous Operates.
             </h2>
           </div>
 

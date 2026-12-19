@@ -1,3 +1,4 @@
+// Nimbous brand logo (component/file names kept for code stability)
 export function TerraPulseMark({ className = 'w-9 h-9' }) {
   return (
     <svg
@@ -18,39 +19,27 @@ export function TerraPulseMark({ className = 'w-9 h-9' }) {
         stroke="#1D3557"
         strokeWidth="1.5"
       />
-      {/* Planetary meridian & orbital track */}
-      <circle
-        cx="24"
-        cy="24"
-        r="15"
-        stroke="#1D3557"
-        strokeWidth="1.75"
-        strokeDasharray="3 3"
-      />
+      {/* Nimbous cloud canopy (climate / atmosphere) */}
       <path
-        d="M24 9C32.2843 9 39 15.7157 39 24C39 28.02 37.42 31.67 34.85 34.36"
+        d="M14.5 31H33.5A6.5 6.5 0 0 0 34.5 18.5A9.8 9.8 0 0 0 15.5 17.5A7 7 0 0 0 14.5 31Z"
+        fill="#1D3557"
+        fillOpacity="0.55"
         stroke="#3978E8"
         strokeWidth="2.5"
-        strokeLinecap="round"
+        strokeLinejoin="round"
       />
+      {/* Initial "N" drawn as a signal trace inside the cloud */}
       <path
-        d="M9 24C9 17.8 12.76 12.48 18.12 10.2"
-        stroke="#55D3BD"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeOpacity="0.65"
-      />
-      {/* Topographical & hydrological signal waveform */}
-      <path
-        d="M9.5 25H15.5L18.8 17.5L23.5 31.5L27.6 21L30.8 25H38.5"
+        d="M20 27.5V20.5L28 27.5V20.5"
         stroke="#55D3BD"
         strokeWidth="2.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-      {/* Satellite telemetry nodes */}
-      <circle cx="24" cy="9" r="2.5" fill="#55D3BD" />
-      <circle cx="34.8" cy="34.3" r="2.2" fill="#3978E8" />
+      {/* Telemetry rain nodes */}
+      <circle cx="18" cy="36.8" r="1.9" fill="#55D3BD" />
+      <circle cx="24" cy="39.2" r="2" fill="#3978E8" />
+      <circle cx="30" cy="36.8" r="1.9" fill="#55D3BD" fillOpacity="0.7" />
     </svg>
   );
 }
@@ -66,9 +55,9 @@ export default function TerraPulseLogo({
       <TerraPulseMark className={markClassName} />
       <div className="flex flex-col">
         <span
-          className={`font-heading font-extrabold tracking-[0.14em] text-[#F4F7FA] leading-none ${textClassName}`}
+          className={`font-heading font-extrabold uppercase tracking-[0.14em] text-[#F4F7FA] leading-none ${textClassName}`}
         >
-          TERRAPULSE
+          Nim<span className="text-[#55D3BD]">bous</span>
         </span>
         {showSubtitle && (
           <span className="font-mono text-[10px] tracking-[0.2em] text-[#55D3BD] uppercase mt-1">
@@ -79,4 +68,3 @@ export default function TerraPulseLogo({
     </div>
   );
 }
-

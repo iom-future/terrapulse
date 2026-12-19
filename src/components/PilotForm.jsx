@@ -119,7 +119,7 @@ export default function PilotForm() {
       const record = {
         ...formData,
         submittedAt: new Date().toISOString(),
-        referenceId: `TP-PILOT-${Math.floor(100000 + Math.random() * 900000)}`,
+        referenceId: `NB-PILOT-${Math.floor(100000 + Math.random() * 900000)}`,
       };
 
       try {
@@ -172,7 +172,7 @@ export default function PilotForm() {
             </h2>
 
             <p className="text-sm sm:text-base lg:text-lg text-[#F4F7FA]/85 leading-relaxed mb-3 sm:mb-4">
-              Partner with TerraPulse to explore early flood-risk monitoring and climate preparedness in your region.
+              Partner with Nimbous to explore early flood-risk monitoring and climate preparedness in your region.
             </p>
 
             <p className="text-xs sm:text-sm text-[#F4F7FA]/75 leading-relaxed mb-6 sm:mb-8">
@@ -234,7 +234,7 @@ export default function PilotForm() {
                   </h3>
 
                   <p className="text-base sm:text-lg text-[#F4F7FA]/90 leading-relaxed p-5 rounded-xl bg-[#1D3557]/40 border border-[#55D3BD]/30 mb-6">
-                    Thank you for your interest in TerraPulse. Your submission has been received. We&apos;ll be in touch to explore how we can work together.
+                    Thank you for your interest in Nimbous. Your submission has been received. We&apos;ll be in touch to explore how we can work together.
                   </p>
 
                   <div className="rounded-xl bg-[#101C2C] border border-white/10 p-4 mb-6 font-mono text-xs space-y-1.5 text-[#7B8794]">
@@ -561,7 +561,7 @@ export default function PilotForm() {
 
                   {/* Privacy Notice */}
                   <div className="pt-4 border-t border-white/10 text-[11px] text-[#7B8794] leading-relaxed">
-                    <strong className="text-[#F4F7FA]/85">Privacy Notice:</strong> Information submitted through this form is used solely to evaluate pilot programme alignment and communicate with your organization regarding TerraPulse. We do not sell or share institutional contact details with third-party marketers.
+                    <strong className="text-[#F4F7FA]/85">Privacy Notice:</strong> Information submitted through this form is used solely to evaluate pilot programme alignment and communicate with your organization regarding Nimbous. We do not sell or share institutional contact details with third-party marketers.
                   </div>
                 </form>
               )}

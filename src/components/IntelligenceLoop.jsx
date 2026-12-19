@@ -277,7 +277,7 @@ export default function IntelligenceLoop() {
               {intelligenceLoopContent.credibilityNote}
             </p>
             <p className="text-xs text-[#7B8794] leading-relaxed">
-              TerraPulse does not replace meteorologists, hydrologists or emergency responders. Every stage of the intelligence loop is designed to organize evidence for human review.
+              Nimbous does not replace meteorologists, hydrologists or emergency responders. Every stage of the intelligence loop is designed to organize evidence for human review.
             </p>
           </div>
         </div>

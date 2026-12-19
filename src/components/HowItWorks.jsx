@@ -592,7 +592,7 @@ export default function HowItWorks() {
                         Human-in-the-Loop Decision Protocol
                       </p>
                       <p className="text-[11px] text-[#7B8794]">
-                        TerraPulse organizes environmental intelligence to help operational teams prioritize attention—all field orders remain with authorized responders.
+                        Nimbous organizes environmental intelligence to help operational teams prioritize attention—all field orders remain with authorized responders.
                       </p>
                     </div>
                     <a

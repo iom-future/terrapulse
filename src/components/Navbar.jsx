@@ -87,7 +87,7 @@ export default function Navbar() {
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
               className="group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#55D3BD] rounded-lg"
-              aria-label="TerraPulse Home"
+              aria-label="Nimbous Home"
             >
               <TerraPulseLogo
                 markClassName="w-9 h-9 transition-transform duration-300 group-hover:scale-105"

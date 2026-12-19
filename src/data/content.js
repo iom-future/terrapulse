@@ -1,4 +1,4 @@
-// Comprehensive content & illustrative telemetry data for TerraPulse
+// Comprehensive content & illustrative telemetry data for Nimbous
 // All dashboard metrics are explicitly labeled as illustrative examples per specification.
 
 export const navLinks = [
@@ -14,7 +14,7 @@ export const heroContent = {
   eyebrow: 'CLIMATE INTELLIGENCE FOR A CHANGING WORLD',
   headline: 'See Risk Earlier. Protect What Matters.',
   subheadline:
-    'TerraPulse turns satellite imagery and local observations into actionable climate intelligence, helping organizations anticipate risks and prepare before disasters strike.',
+    'Nimbous turns satellite imagery and local observations into actionable climate intelligence, helping organizations anticipate risks and prepare before disasters strike.',
   primaryCta: 'Request Early Access',
   secondaryCta: 'Explore the Platform',
   supportingText:
@@ -180,10 +180,10 @@ export const problemContent = {
 };
 
 export const howItWorksContent = {
-  eyebrow: 'THE TERRAPULSE PLATFORM',
+  eyebrow: 'THE NIMBOUS PLATFORM',
   headline: 'From Environmental Data to Decisions That Matter.',
   description:
-    'TerraPulse unifies environmental sources into one intelligence platform to monitor conditions, assess exposure, and drive coordinated action.',
+    'Nimbous unifies environmental sources into one intelligence platform to monitor conditions, assess exposure, and drive coordinated action.',
   steps: [
     {
       number: '01',
@@ -427,7 +427,7 @@ export const audienceContent = {
     badge: 'INITIAL MARKET FOCUS: NIGERIA & FLOOD PREPAREDNESS',
     title: 'Starting With Focused Flood-Risk Monitoring in Nigeria',
     description:
-      'Rather than claiming to predict every natural disaster everywhere, TerraPulse begins with a clear, high-impact focus: helping organizations in Nigeria identify and monitor flood exposure across river basins, coastal zones and urban watersheds before and during high-risk periods.',
+      'Rather than claiming to predict every natural disaster everywhere, Nimbous begins with a clear, high-impact focus: helping organizations in Nigeria identify and monitor flood exposure across river basins, coastal zones and urban watersheds before and during high-risk periods.',
     pilotGoals: [
       { area: 'Geographic coverage', question: 'How much of the pilot area can be reliably monitored?' },
       { area: 'Data reliability', question: 'How complete and dependable are the input datasets?' },
@@ -489,7 +489,7 @@ export const futureVisionContent = {
   description:
     'Evolving into a comprehensive environmental layer that tracks how climate risks shift across landscapes and seasons.',
   roadmapNotice:
-    'Long-Term Capability Roadmap — TerraPulse launches with flood-risk intelligence first and expands into broader environmental layers as datasets and validation mature.',
+    'Long-Term Capability Roadmap — Nimbous launches with flood-risk intelligence first and expands into broader environmental layers as datasets and validation mature.',
   layers: [
     {
       id: '01',
@@ -563,7 +563,7 @@ export const trustContent = {
   eyebrow: 'TRUST IS PART OF THE PRODUCT',
   headline: 'Climate Intelligence Must Be Dependable.',
   description:
-    'Because environmental threats affect human lives and critical infrastructure, TerraPulse communicates uncertainty clearly to support responsible human decisions.',
+    'Because environmental threats affect human lives and critical infrastructure, Nimbous communicates uncertainty clearly to support responsible human decisions.',
   principles: [
     {
       title: 'Evidence-Based Analysis',
@@ -580,7 +580,7 @@ export const trustContent = {
     {
       title: 'Human Decision-Making',
       description:
-        'TerraPulse supports decision-makers; it does not independently authorize evacuations or replace emergency management professionals.',
+        'Nimbous supports decision-makers; it does not independently authorize evacuations or replace emergency management professionals.',
       icon: 'Users',
     },
     {
@@ -609,32 +609,32 @@ export const trustContent = {
 
 export const faqContent = [
   {
-    question: 'What is TerraPulse?',
+    question: 'What is Nimbous?',
     answer:
-      'TerraPulse is an AI-powered climate intelligence platform that helps organizations understand environmental conditions, monitor potential risks and make better-informed preparedness decisions.',
+      'Nimbous is an AI-powered climate intelligence platform that helps organizations understand environmental conditions, monitor potential risks and make better-informed preparedness decisions.',
   },
   {
-    question: 'What environmental risks does TerraPulse monitor?',
+    question: 'What environmental risks does Nimbous monitor?',
     answer:
       'The initial product direction focuses on flood-risk monitoring. The longer-term platform may expand to other environmental threats, including drought, extreme heat and coastal erosion.',
   },
   {
-    question: 'How does TerraPulse work?',
+    question: 'How does Nimbous work?',
     answer:
       'It combines relevant satellite imagery, weather information, geographic datasets and local observations, then uses geospatial analysis and AI-assisted processing to generate environmental insights.',
   },
   {
-    question: 'Does TerraPulse predict natural disasters?',
+    question: 'Does Nimbous predict natural disasters?',
     answer:
-      'TerraPulse aims to support risk assessment and early awareness. Its assessments depend on available data and validated analytical capabilities. It should not be presented as guaranteeing disaster prediction.',
+      'Nimbous aims to support risk assessment and early awareness. Its assessments depend on available data and validated analytical capabilities. It should not be presented as guaranteeing disaster prediction.',
   },
   {
-    question: 'Who can use TerraPulse?',
+    question: 'Who can use Nimbous?',
     answer:
       'Government agencies, humanitarian organizations, infrastructure operators, insurance teams, researchers and other organizations working with environmental risk.',
   },
   {
-    question: 'Does TerraPulse replace emergency response teams?',
+    question: 'Does Nimbous replace emergency response teams?',
     answer:
       'No. It is designed to support professionals with better environmental information, not replace their judgment or operational authority.',
   },
@@ -713,7 +713,7 @@ export const testimonialsContent = {
     {
       id: 'tunde-adeyemi',
       quote:
-        'When seasonal waters rise in the lower basin, we previously relied on fragmented reports after communities were already cut off. TerraPulse provides the unified spatial clarity emergency directors need to stage resources ahead of time.',
+        'When seasonal waters rise in the lower basin, we previously relied on fragmented reports after communities were already cut off. Nimbous provides the unified spatial clarity emergency directors need to stage resources ahead of time.',
       name: 'Engr. Tunde Adeyemi',
       role: 'State Emergency Preparedness Advisor',
       organization: 'Emergency Operations Coordination Unit (Nigeria)',

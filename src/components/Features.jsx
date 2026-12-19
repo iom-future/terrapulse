@@ -186,7 +186,7 @@ function FeatureVisual({ type }) {
           <div className="p-3 rounded-lg bg-[#101C2C] border border-[#55D3BD]/30 space-y-1.5">
             <div className="flex items-center justify-between">
               <span className="px-2 py-0.5 rounded bg-[#55D3BD]/15 text-[#55D3BD] font-mono text-[10px]">
-                ALERT #TP-204 (SAMPLE)
+                ALERT #NB-204 (SAMPLE)
               </span>
               <span className="font-mono text-[10px] text-[#7B8794]">T - 02h 15m</span>
             </div>

@@ -37,7 +37,7 @@ export default function FinalCTA() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#101C2C]/90 border border-[#55D3BD]/30 mb-6">
             <Radio className="w-3.5 h-3.5 text-[#55D3BD]" />
             <span className="font-mono text-xs font-semibold tracking-[0.14em] text-[#55D3BD] uppercase">
-              TERRAPULSE PARTNERSHIP PROGRAMME
+              NIMBOUS PARTNERSHIP PROGRAMME
             </span>
           </div>
 
@@ -58,7 +58,7 @@ export default function FinalCTA() {
               onClick={handleScrollToPilot}
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-[#3978E8] hover:bg-[#2d66cc] text-white font-semibold text-base shadow-[0_10px_30px_rgba(57,120,232,0.4)] hover:shadow-[0_12px_35px_rgba(57,120,232,0.6)] transition-all duration-200"
             >
-              <span>Partner With TerraPulse</span>
+              <span>Partner With Nimbous</span>
               <ArrowRight className="w-5 h-5" />
             </a>
           </div>

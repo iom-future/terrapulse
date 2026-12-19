@@ -216,7 +216,7 @@ export default function Trust() {
                 <div className="pt-2 flex items-start gap-2 text-[11px] font-mono text-[#7B8794]">
                   <Info className="w-3.5 h-3.5 text-[#55D3BD] shrink-0 mt-0.5" />
                   <span>
-                    Sample interface layout. TerraPulse does not display unvalidated confidence percentages or present model outputs as verified field observations.
+                    Sample interface layout. Nimbous does not display unvalidated confidence percentages or present model outputs as verified field observations.
                   </span>
                 </div>
               </div>

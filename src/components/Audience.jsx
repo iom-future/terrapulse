@@ -140,7 +140,7 @@ export default function Audience() {
                   Core Pilot Objective
                 </span>
                 <p className="text-xs sm:text-sm text-[#F4F7FA]/90 leading-relaxed">
-                  Demonstrate that TerraPulse can help an organization understand flood exposure more effectively than its existing fragmented information sources.
+                  Demonstrate that Nimbous can help an organization understand flood exposure more effectively than its existing fragmented information sources.
                 </p>
               </div>
 
