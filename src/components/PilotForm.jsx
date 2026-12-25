@@ -296,7 +296,7 @@ export default function PilotForm() {
                         value={formData.fullName}
                         onChange={handleChange}
                         onBlur={handleBlur}
-                        placeholder="e.g., Dr. Amina Bello"
+                        placeholder="e.g., Dr. Blessing Akor"
                         aria-invalid={Boolean(errors.fullName)}
                         aria-describedby={errors.fullName ? 'error-fullName' : undefined}
                         className={`w-full px-4 py-3 rounded-lg bg-[#101C2C] border text-sm text-[#F4F7FA] placeholder-[#7B8794]/60 focus:outline-none transition-colors ${
@@ -331,7 +331,7 @@ export default function PilotForm() {
                         value={formData.workEmail}
                         onChange={handleChange}
                         onBlur={handleBlur}
-                        placeholder="e.g., a.bello@agency.gov.ng"
+                        placeholder="e.g., b.akor@agency.gov.ng"
                         aria-invalid={Boolean(errors.workEmail)}
                         aria-describedby={errors.workEmail ? 'error-workEmail' : undefined}
                         className={`w-full px-4 py-3 rounded-lg bg-[#101C2C] border text-sm text-[#F4F7FA] placeholder-[#7B8794]/60 focus:outline-none transition-colors ${

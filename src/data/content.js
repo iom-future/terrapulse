@@ -653,9 +653,9 @@ export const teamContent = {
   members: [
     {
       id: 'amina-bello',
-      name: 'Dr. Amina Bello',
-      role: 'Head of Remote Sensing & Climate Science',
-      bio: 'Over 14 years specializing in Synthetic Aperture Radar (SAR) and multispectral Earth observation across West African river basins.',
+      name: 'Dr. Blessing Akor',
+      role: 'Co-Founder & Chief Executive Officer',
+      bio: 'Over 14 years specializing in Synthetic Aperture Radar (SAR), climate risk leadership, and multispectral Earth observation across West African river basins.',
       location: 'Abuja, Nigeria',
       imageKey: 'team_amina_bello',
     },
