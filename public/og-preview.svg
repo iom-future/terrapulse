@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#101C2C"/>
+  <defs>
+    <radialGradient id="nb-glow-primary" cx="880" cy="220" r="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3978E8" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#1D3557" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#101C2C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nb-glow-teal" cx="260" cy="520" r="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55D3BD" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#101C2C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nb-headline-grad" x1="100" y1="340" x2="980" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F7FA"/>
+      <stop offset="0.55" stop-color="#55D3BD"/>
+      <stop offset="1" stop-color="#3978E8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#nb-glow-primary)"/>
+  <rect width="1200" height="630" fill="url(#nb-glow-teal)"/>
+
+  <!-- Geospatial Telemetry Grid -->
+  <g stroke="#1D3557" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+
+  <!-- Subtle Watershed Contour Overlay on Right -->
+  <g opacity="0.32">
+    <path d="M760 630C810 470 920 390 1200 280" stroke="#55D3BD" stroke-width="2" stroke-dasharray="8 6"/>
+    <path d="M840 630C890 500 980 430 1200 340" stroke="#3978E8" stroke-width="3"/>
+    <circle cx="965" cy="438" r="34" fill="#3978E8" fill-opacity="0.16" stroke="#3978E8" stroke-width="1.5"/>
+    <circle cx="965" cy="438" r="5" fill="#55D3BD"/>
+    <circle cx="1075" cy="382" r="24" fill="#55D3BD" fill-opacity="0.15" stroke="#55D3BD" stroke-width="1.5"/>
+  </g>
+
+  <!-- Nimbous Brand Symbol -->
+  <g transform="translate(96, 118) scale(1.65)">
+    <rect x="2" y="2" width="60" height="60" rx="14" fill="#0A121E" stroke="#1D3557" stroke-width="2"/>
+    <path d="M19.3 41.3H44.7A8.7 8.7 0 0 0 46 24.7A13.1 13.1 0 0 0 20.7 23.3A9.3 9.3 0 0 0 19.3 41.3Z" fill="#1D3557" fill-opacity="0.65" stroke="#3978E8" stroke-width="3.3" stroke-linejoin="round"/>
+    <path d="M26.7 36.7V27.3L37.3 36.7V27.3" stroke="#55D3BD" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="24" cy="49" r="2.5" fill="#55D3BD"/>
+    <circle cx="32" cy="52.3" r="2.7" fill="#3978E8"/>
+    <circle cx="40" cy="49" r="2.5" fill="#55D3BD" fill-opacity="0.7"/>
+  </g>
+
+  <!-- Wordmark & Category -->
+  <text x="224" y="170" fill="#F4F7FA" font-family="'Manrope', 'Inter', sans-serif" font-size="48" font-weight="800" letter-spacing="6">NIM<tspan fill="#55D3BD">BOUS</tspan></text>
+  <text x="227" y="202" fill="#55D3BD" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="600" letter-spacing="3.5">AI-POWERED CLIMATE RISK INTELLIGENCE</text>
+
+  <!-- Main Value Proposition -->
+  <text x="96" y="330" fill="url(#nb-headline-grad)" font-family="'Manrope', 'Inter', sans-serif" font-size="56" font-weight="800" letter-spacing="-1">See Risk Earlier. Protect What Matters.</text>
+  <text x="96" y="388" fill="#F4F7FA" fill-opacity="0.86" font-family="'Inter', sans-serif" font-size="24" font-weight="400">Turning satellite imagery, environmental data, and local observations</text>
+  <text x="96" y="424" fill="#F4F7FA" fill-opacity="0.86" font-family="'Inter', sans-serif" font-size="24" font-weight="400">into actionable flood and climate intelligence across Nigeria.</text>
+
+  <!-- Bottom Status & Location Pill -->
+  <rect x="96" y="486" width="248" height="48" rx="24" fill="#3978E8"/>
+  <text x="220" y="516" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="15" font-weight="700" letter-spacing="1" text-anchor="middle">EARLY ACCESS PILOT</text>
+
+  <rect x="364" y="486" width="388" height="48" rx="24" fill="#1D3557" fill-opacity="0.65" stroke="#55D3BD" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="394" cy="510" r="5" fill="#55D3BD"/>
+  <text x="412" y="515" fill="#F4F7FA" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="500" letter-spacing="1">JOS, PLATEAU STATE • NIGERIA</text>
+</svg>

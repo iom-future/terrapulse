@@ -740,4 +740,22 @@ export const testimonialsContent = {
   ],
 };
 
+export const footerContent = {
+  tagline: 'See Risk Earlier. Protect What Matters.',
+  shortDescription:
+    'Turning environmental data into intelligence that helps organizations understand risk, prepare earlier and protect what matters.',
+  address: {
+    street: '12 Yakubu Gowon Way, Rayfield',
+    city: 'Jos',
+    state: 'Plateau State',
+    postalCode: '930103',
+    country: 'Nigeria',
+    countryCode: 'NG',
+    geoRegion: 'NG-PL',
+    formatted: '12 Yakubu Gowon Way, Rayfield, Jos, Plateau State, 930103, Nigeria',
+  },
+  copyright: '© 2026 Nimbous. All rights reserved.',
+};
+
+
 

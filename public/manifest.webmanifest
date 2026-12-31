@@ -1,0 +1,16 @@
+{
+  "name": "Nimbous | AI-Powered Climate Risk Intelligence",
+  "short_name": "Nimbous",
+  "description": "Turning satellite imagery, environmental data, and local observations into actionable climate and flood-risk intelligence across Nigeria.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101C2C",
+  "theme_color": "#101C2C",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

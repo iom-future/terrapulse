@@ -2,57 +2,204 @@
 <html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="%BASE_URL%sitemap.xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="theme-color" content="#101C2C" />
+
+    <!-- Primary SEO Meta Tags -->
     <title>Nimbous | AI-Powered Climate Risk Intelligence</title>
+    <meta name="title" content="Nimbous | AI-Powered Climate Risk Intelligence" />
     <meta
       name="description"
-      content="Nimbous transforms environmental data into actionable climate intelligence, helping organizations monitor risks and prepare for a more resilient future."
+      content="Nimbous turns satellite imagery and environmental data into actionable climate and flood-risk intelligence to help organizations in Nigeria prepare earlier."
     />
     <meta
       name="keywords"
-      content="climate risk intelligence, flood monitoring Nigeria, geospatial intelligence, satellite earth observation, disaster preparedness platform, environmental risk assessment, Nimbous"
+      content="Nimbous, climate risk intelligence, flood monitoring Nigeria, geospatial intelligence, satellite earth observation, SAR flood mapping, disaster preparedness platform, environmental risk assessment, Jos, Plateau State, Nigeria climate intelligence"
     />
-    <meta name="theme-color" content="#101C2C" />
-    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <meta name="author" content="Nimbous" />
+    <meta name="application-name" content="Nimbous" />
 
-    <!-- Preload Critical Above-The-Fold Hero Image for instant render -->
-    <link
-      rel="preload"
-      as="image"
-      href="/images/hero-satellite.webp"
-      type="image/webp"
-      fetchpriority="high"
-    />
+    <!-- Web Crawler & Indexing Directives -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://iom-future.github.io/terrapulse/" />
+
+    <!-- Regional & Geo SEO -->
+    <meta name="geo.region" content="NG-PL" />
+    <meta name="geo.placename" content="Jos, Plateau State, Nigeria" />
 
     <!-- Open Graph / Social Metadata -->
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://iom-future.github.io/terrapulse/" />
+    <meta property="og:locale" content="en_NG" />
     <meta property="og:title" content="Nimbous | AI-Powered Climate Risk Intelligence" />
     <meta
       property="og:description"
       content="See Risk Earlier. Protect What Matters. Nimbous turns satellite imagery, environmental data and local observations into actionable climate intelligence."
     />
     <meta property="og:site_name" content="Nimbous" />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:image" content="https://iom-future.github.io/terrapulse/og-preview.svg" />
+    <meta property="og:image:alt" content="Nimbous AI-Powered Climate Risk and Flood Intelligence Platform" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://iom-future.github.io/terrapulse/" />
     <meta name="twitter:title" content="Nimbous | AI-Powered Climate Risk Intelligence" />
     <meta
       name="twitter:description"
-      content="Nimbous transforms environmental data into actionable climate intelligence, helping organizations monitor risks and prepare for a more resilient future."
+      content="See Risk Earlier. Protect What Matters. Nimbous transforms environmental data into actionable climate and flood-risk intelligence across Nigeria."
+    />
+    <meta name="twitter:image" content="https://iom-future.github.io/terrapulse/og-preview.svg" />
+    <meta name="twitter:image:alt" content="Nimbous AI-Powered Climate Risk and Flood Intelligence Platform" />
+
+    <!-- Preload Critical Above-The-Fold Hero Image for instant render -->
+    <link
+      rel="preload"
+      as="image"
+      href="%BASE_URL%images/hero-satellite.webp"
+      type="image/webp"
+      fetchpriority="high"
     />
 
     <!-- Google Fonts: Manrope (Headings) & Inter (Body) & JetBrains Mono (Telemetry/Labels) -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Schema.org Structured Data (Organization, WebSite, SoftwareApplication, FAQPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://iom-future.github.io/terrapulse/#organization",
+            "name": "Nimbous",
+            "url": "https://iom-future.github.io/terrapulse/",
+            "logo": "https://iom-future.github.io/terrapulse/favicon.svg",
+            "slogan": "See Risk Earlier. Protect What Matters.",
+            "description": "AI-powered climate risk and flood-monitoring intelligence platform combining satellite Earth observation, hydrological data, and local observations across Nigeria.",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "12 Yakubu Gowon Way, Rayfield",
+              "addressLocality": "Jos",
+              "addressRegion": "Plateau State",
+              "postalCode": "930103",
+              "addressCountry": "NG"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://iom-future.github.io/terrapulse/#website",
+            "url": "https://iom-future.github.io/terrapulse/",
+            "name": "Nimbous",
+            "description": "See Risk Earlier. Protect What Matters. Turning environmental data into actionable climate intelligence for resilient communities and infrastructure.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://iom-future.github.io/terrapulse/#organization"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Nimbous",
+            "url": "https://iom-future.github.io/terrapulse/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web-based",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "description": "Early Access Pilot Programme"
+            },
+            "description": "Nimbous turns satellite imagery, weather feeds, topographic models, and local observations into actionable climate intelligence, helping organizations anticipate flood and environmental risks before disasters strike.",
+            "creator": {
+              "@id": "https://iom-future.github.io/terrapulse/#organization"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Nimbous?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Nimbous is an AI-powered climate intelligence platform that helps organizations understand environmental conditions, monitor potential risks and make better-informed preparedness decisions."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What environmental risks does Nimbous monitor?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The initial product direction focuses on flood-risk monitoring. The longer-term platform may expand to other environmental threats, including drought, extreme heat and coastal erosion."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does Nimbous work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It combines relevant satellite imagery, weather information, geographic datasets and local observations, then uses geospatial analysis and AI-assisted processing to generate environmental insights."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Nimbous predict natural disasters?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Nimbous aims to support risk assessment and early awareness. Its assessments depend on available data and validated analytical capabilities. It should not be presented as guaranteeing disaster prediction."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Who can use Nimbous?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Government agencies, humanitarian organizations, infrastructure operators, insurance teams, researchers and other organizations working with environmental risk."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Nimbous replace emergency response teams?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. It is designed to support professionals with better environmental information, not replace their judgment or operational authority."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can organizations request a pilot programme?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Interested organizations can submit their details through the early access form."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-[#101C2C] text-[#F4F7FA] antialiased selection:bg-[#3978E8] selection:text-white">
     <div id="root"></div>
+    <noscript>
+      <div style="max-width: 720px; margin: 40px auto; padding: 24px; font-family: sans-serif; color: #F4F7FA; background-color: #101C2C;">
+        <h1>Nimbous — AI-Powered Climate Risk Intelligence</h1>
+        <p>See Risk Earlier. Protect What Matters. Nimbous turns satellite imagery, environmental data, and local observations into actionable climate and flood-risk intelligence, helping organizations in Nigeria anticipate risks and prepare before disasters strike.</p>
+        <p>Address: 12 Yakubu Gowon Way, Rayfield, Jos, Plateau State, 930103, Nigeria.</p>
+        <p>Please enable JavaScript to experience the full interactive Nimbous platform.</p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

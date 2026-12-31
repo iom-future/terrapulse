@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { X, ArrowUpRight, Shield, FileText, BookOpen } from 'lucide-react';
+import { X, ArrowUpRight, Shield, FileText, BookOpen, MapPin } from 'lucide-react';
 import TerraPulseLogo from '../assets/logo/TerraPulseLogo';
+import { footerContent } from '../data/content';
 
 const resourceModals = {
   insights: {
@@ -32,6 +33,7 @@ const resourceModals = {
       'Responsible Data Collection: Nimbous collects only the institutional contact and pilot scoping details voluntarily submitted through our Early Access Programme form.',
       'Operational Security & Sensitive Locations: Nimbous enforces strict access controls around sensitive infrastructure coordinates and community observations shared during pilot engagements.',
       'No Third-Party Commercial Resale: Contact details and organizational pilot inquiries are used solely for evaluating collaboration opportunities and are never sold or shared with external advertising networks.',
+      `Registered Office: ${footerContent.address.formatted}.`,
     ],
   },
 };
@@ -65,13 +67,19 @@ export default function Footer() {
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
               className="inline-block mb-4 focus:outline-none"
+              aria-label="Nimbous Home"
             >
               <TerraPulseLogo showSubtitle />
             </a>
 
-            <p className="text-sm text-[#7B8794] leading-relaxed max-w-sm mb-6">
-              Turning environmental data into intelligence that helps organizations understand risk, prepare earlier and protect what matters.
+            <p className="text-sm text-[#7B8794] leading-relaxed max-w-sm mb-5">
+              {footerContent.shortDescription}
             </p>
+
+            <address className="not-italic flex items-start gap-2.5 text-xs text-[#7B8794] max-w-sm leading-relaxed mb-6">
+              <MapPin className="w-4 h-4 text-[#55D3BD] shrink-0 mt-0.5" aria-hidden="true" />
+              <span>{footerContent.address.formatted}</span>
+            </address>
 
             {/* Social Links */}
             <div className="flex items-center gap-3">
