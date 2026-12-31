@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iom-future.github.io/terrapulse/sitemap.xml
+Sitemap: https://nimbous.org/sitemap.xml
